@@ -19,7 +19,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Divyanshu_Bisht-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanshu-bisht-102822313)
 [![Gmail](https://img.shields.io/badge/Gmail-bishtdishu25%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bishtdishu25@gmail.com)
-[![Resume](https://img.shields.io/badge/📄_Resume-View_Now-00C853?style=for-the-badge)](https://ap.wps.com/cms/docs/d/cbCaeqVbyBy0P46E)
+[![Resume](https://img.shields.io/badge/📄_Resume-View_Now-00C853?style=for-the-badge)](https://ap.wps.com/l/cbCaeqVbyBy0P46E)
 
 </div>
 
